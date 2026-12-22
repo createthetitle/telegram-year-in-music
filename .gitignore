@@ -1,0 +1,13 @@
+node_modules/
+.build/
+.swiftpm/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+*.wav
+/silent*.mp4
+/YearInMusic*.mp4
+/test-results/
+/playwright-report/
+__pycache__/

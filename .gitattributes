@@ -1,0 +1,10 @@
+* text=auto
+/index.html linguist-generated=true
+/iOS/*.html linguist-generated=true
+/assets/lottie.min.js linguist-vendored=true
+/assets/*.json linguist-generated=true
+/assets/audio/spectrum.json linguist-generated=true
+*.mp4 binary
+*.woff2 binary
+*.mp3 binary
+*.webp binary
