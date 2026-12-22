@@ -1,0 +1,12 @@
+{
+  "intro":2.5,
+  "pages":[
+    {"id":"justice","artist":"Justice","title":"Flower In A Hurricane","from":61,"demo":3.6,"live":5},
+    {"id":"stateside","artist":"PinkPantheress","title":"Stateside","from":60,"demo":3.4,"live":5},
+    {"id":"nicole","artist":"ADÉLA","title":"Nicole Kidman","from":13,"demo":3.4,"live":5},
+    {"id":"ohyeah","artist":"Steve Lacy","title":"oh yeah?","from":11,"demo":4.6,"live":8},
+    {"id":"loser","artist":"Tame Impala","title":"Loser","from":0,"demo":3.2,"live":5},
+    {"id":"ring","artist":"Tyler, The Creator","title":"Ring Ring Ring","from":63,"demo":4.3,"live":8},
+    {"id":"nicole","artist":"ADÉLA","title":"Nicole Kidman","from":13,"demo":4.8,"live":12}
+  ]
+}
